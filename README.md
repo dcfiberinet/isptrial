@@ -5,8 +5,8 @@ A free trial of ISP Management Solution, the web dashboard for MikroTik PPPoE, H
 ## Install (Ubuntu 22.04 / 24.04 or Debian 12)
 
 ```bash
-curl -fsSLO https://raw.githubusercontent.com/YOUR-GITHUB-NAME/YOUR-REPO/main/install-ispmstrial.sh
-sudo bash install-ispmstrial.sh
+curl -fsSLO https://raw.githubusercontent.com/dcfiberinet/isptrial/main/ispmstrial.sh
+sudo bash ispmstrial.sh
 ```
 
 The installer asks for the **package password** only. Everything else is set for you:

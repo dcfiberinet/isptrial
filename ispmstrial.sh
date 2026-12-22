@@ -13,7 +13,7 @@
 set -euo pipefail
 
 # ------------------------------------------------------------------ settings (fixed for the trial)
-PKG_URL="${PKG_URL:-https://github.com/YOUR-GITHUB-NAME/YOUR-REPO/releases/latest/download/ispmstrial.rar}"   # <- put your GitHub link here
+PKG_URL="${PKG_URL:-https://github.com/dcfiberinet/isptrial/releases/latest/download/ispmstrial.rar}"   # <- put your GitHub link here
 PKG_NAME="ispmstrial.rar"
 PORT=8080
 DIR=/opt/trial/ispmstrial
